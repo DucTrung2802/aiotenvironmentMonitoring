@@ -1,0 +1,5 @@
+__pycache__/
+*.pkl
+data/raw/
+config/firebase_config.json
+.env
